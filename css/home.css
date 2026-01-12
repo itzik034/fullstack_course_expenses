@@ -1,0 +1,317 @@
+/* Home Page Styling */
+
+.homeMain {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.expensesFormFill {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-xl);
+    border: 1px solid var(--slate-200);
+    transition: var(--transition);
+    animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.expensesFormFill:hover {
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-2px);
+}
+
+.expensesFormFill h2 {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--slate-900);
+    background: linear-gradient(135deg, var(--primary-indigo) 0%, var(--primary-indigo-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--slate-200);
+}
+
+.expForm {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 1.25rem;
+}
+
+.expForm label {
+    font-weight: 600;
+    color: var(--slate-700);
+    font-size: 0.9375rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.expFields {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+    border: 2px solid var(--slate-300);
+    border-radius: var(--radius-md);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9375rem;
+    color: var(--slate-800);
+    background: var(--white);
+    transition: var(--transition);
+    outline: none;
+}
+
+.expFields:focus {
+    border-color: var(--primary-indigo);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+    transform: translateY(-1px);
+}
+
+.expFields:hover {
+    border-color: var(--slate-400);
+}
+
+.expFields::placeholder {
+    color: var(--slate-400);
+}
+
+select.expFields {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%234F46E5' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+}
+
+textarea.expFields {
+    resize: vertical;
+    min-height: 100px;
+    font-family: 'Inter', sans-serif;
+}
+
+button.expFields {
+    background: linear-gradient(135deg, var(--primary-indigo) 0%, var(--primary-indigo-dark) 100%);
+    color: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    padding: 1rem 2rem;
+    margin-top: 0.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.875rem;
+    width: 100%;
+}
+
+button.expFields:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, var(--primary-indigo-dark) 0%, var(--primary-indigo) 100%);
+}
+
+button.expFields:active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-sm);
+}
+
+.required {
+    color: var(--error);
+    font-weight: 700;
+    margin-left: 0.25rem;
+}
+
+#validationText {
+    color: var(--error);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-top: -0.5rem;
+    padding: 0.5rem;
+    background: rgba(239, 68, 68, 0.1);
+    border-radius: var(--radius-sm);
+    width: 100%;
+    border-left: 3px solid var(--error);
+    display: none; /* Hidden by default */
+}
+
+#validationText:not(:empty) {
+    display: block; /* Show only when not empty */
+}
+
+#expTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    margin: 2rem 0;
+    animation: slideUp 0.6s ease-out 0.1s both;
+}
+
+#expTable thead {
+    background: linear-gradient(135deg, var(--primary-indigo) 0%, var(--primary-indigo-light) 100%);
+}
+
+#expTable th {
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--white);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#expTable td {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--slate-200);
+    color: var(--slate-700);
+    transition: var(--transition);
+}
+
+#expTable tbody tr {
+    transition: var(--transition);
+}
+
+#expTable tbody tr:hover {
+    background: var(--slate-50);
+}
+
+#expTable tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Action buttons in table */
+.editItem, .deleteItem, .saveItem, .cancelItem {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: var(--transition);
+    margin: 0 0.25rem;
+}
+
+.editItem {
+    background: var(--slate-200);
+    color: var(--slate-700);
+}
+
+.editItem:hover {
+    background: var(--primary-indigo-light);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.deleteItem {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--error);
+}
+
+.deleteItem:hover {
+    background: var(--error);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.saveItem {
+    background: var(--success);
+    color: var(--white);
+}
+
+.saveItem:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.cancelItem {
+    background: var(--slate-300);
+    color: var(--slate-700);
+}
+
+.cancelItem:hover {
+    background: var(--slate-400);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .homeMain {
+        padding: 0.5rem;
+    }
+    
+    .expensesFormFill {
+        padding: 1.5rem;
+        max-width: 100%;
+    }
+    
+    .expensesFormFill h2 {
+        font-size: 1.5rem;
+    }
+    
+    #expTable {
+        font-size: 0.875rem;
+        display: block;
+        overflow-x: auto;
+    }
+    
+    #expTable th,
+    #expTable td {
+        padding: 0.75rem 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .expensesFormFill {
+        padding: 1rem;
+    }
+    
+    .expFields {
+        padding: 0.75rem;
+    }
+    
+    button.expFields {
+        padding: 0.875rem 1.5rem;
+    }
+}

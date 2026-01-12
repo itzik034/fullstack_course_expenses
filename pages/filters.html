@@ -1,0 +1,36 @@
+<link rel="stylesheet" href="css/filters.css">
+
+<div class="filters">
+   <!-- Filter by amount -->
+   <input type="number" id="filterByAmount" placeholder="Filter By Amount..." class="filterSelect" min="0">
+
+   <!-- Filter by year -->
+   <select id="filterByYear" class="filterSelect">
+      <option value="" disabled selected>Filter by year...</option>
+   </select>
+
+   <!-- Filter by month -->
+   <select id="filterByMonth" class="filterSelect" disabled>
+      <option value="" disabled selected>Filter by month...</option>
+   </select>
+
+   <!-- Filter by day -->
+   <select id="filterByDay" class="filterSelect" disabled>
+      <option value="" disabled selected>Filter by day...</option>
+   </select>
+
+   <!-- Reset button -->
+   <button id="resetFilters" class="filterSelect">Reset</button>
+</div>
+
+<div class="filteredTableFill">
+   <table id="filteredTable">
+      <thead>
+         <th>Category</th>
+         <th>Description</th>
+         <th>Amount</th>
+         <th>Date</th>
+      </thead>
+      <tbody id="filteredTableBody"></tbody>
+   </table>
+</div>

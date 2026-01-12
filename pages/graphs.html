@@ -1,0 +1,49 @@
+<link rel="stylesheet" href="css/graphs.css">
+
+<div class="graphsMain">
+    <h2>Graphs & Statistics</h2>
+    
+    <!-- Filter Section -->
+    <div class="graphsFilters">
+        <label>Start Date:</label>
+        <input type="date" id="filterStartDate" class="filterSelect">
+        
+        <label>End Date:</label>
+        <input type="date" id="filterEndDate" class="filterSelect">
+        
+        <label>Category:</label>
+        <select id="filterCategory" class="filterSelect">
+            <option value="">All Categories</option>
+            <option value="Food">Food</option>
+            <option value="Fuel">Fuel</option>
+            <option value="Leisure">Leisure</option>
+            <option value="Taxes">Taxes</option>
+            <option value="Daily Life">Daily Life</option>
+            <option value="other">Other</option>
+        </select>
+        
+        <button id="resetFilters" class="filterSelect">Reset Filters</button>
+    </div>
+    
+    <!-- Charts Section -->
+    <div class="chartsContainer">
+        <div class="chartWrapper">
+            <h3>Expenses by Category</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+        
+        <div class="chartWrapper">
+            <h3>Monthly Expense Trends</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+    </div>
+    
+    <!-- Export Section -->
+    <div class="exportSection">
+        <h3>Export Reports</h3>
+        <button id="exportPDF" class="exportButton">Export to PDF</button>
+        <button id="exportCSV" class="exportButton">Export to CSV</button>
+    </div>
+</div>
+
+

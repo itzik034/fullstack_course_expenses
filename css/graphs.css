@@ -1,0 +1,294 @@
+/* Graphs & Statistics page styling  */
+
+.graphsMain {
+    padding: 2rem 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.graphsMain h2 {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2.25rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary-indigo) 0%, var(--primary-indigo-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.5px;
+}
+
+.graphsFilters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--slate-200);
+    animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.graphsFilters label {
+    font-weight: 600;
+    color: var(--slate-700);
+    font-size: 0.9375rem;
+    min-width: 100px;
+}
+
+.filterSelect {
+    padding: 0.875rem 1.25rem;
+    border: 2px solid var(--slate-300);
+    border-radius: var(--radius-md);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9375rem;
+    color: var(--slate-700);
+    background: var(--white);
+    transition: var(--transition);
+    outline: none;
+    cursor: pointer;
+    min-width: 150px;
+}
+
+.filterSelect:hover {
+    border-color: var(--slate-400);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.filterSelect:focus {
+    border-color: var(--primary-indigo);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+select.filterSelect {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%234F46E5' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+}
+
+button.filterSelect {
+    background: linear-gradient(135deg, var(--slate-600) 0%, var(--slate-700) 100%);
+    color: var(--white);
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.875rem;
+}
+
+button.filterSelect:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, var(--slate-700) 0%, var(--slate-800) 100%);
+}
+
+button.filterSelect:active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-sm);
+}
+
+.chartsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+    animation: slideUp 0.6s ease-out 0.1s both;
+}
+
+.chartWrapper {
+    flex: 1 1 400px;
+    max-width: 600px;
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--slate-200);
+    transition: var(--transition);
+}
+
+.chartWrapper:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+}
+
+.chartWrapper h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--slate-800);
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--slate-200);
+}
+
+.chartWrapper canvas {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 400px;
+}
+
+.exportSection {
+    margin-top: 2rem;
+    padding: 2rem;
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--slate-200);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    animation: slideUp 0.7s ease-out 0.2s both;
+}
+
+.exportSection h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--slate-800);
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--slate-200);
+}
+
+.exportButton {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+    box-shadow: var(--shadow-md);
+    min-width: 180px;
+}
+
+.exportButton:first-of-type {
+    background: linear-gradient(135deg, var(--error) 0%, #DC2626 100%);
+    color: var(--white);
+}
+
+.exportButton:first-of-type:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, #DC2626 0%, var(--error) 100%);
+}
+
+.exportButton:last-of-type {
+    background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
+    color: var(--white);
+}
+
+.exportButton:last-of-type:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, #059669 0%, var(--success) 100%);
+}
+
+.exportButton:active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .graphsMain {
+        padding: 1rem 0.5rem;
+    }
+    
+    .graphsMain h2 {
+        font-size: 1.75rem;
+    }
+    
+    .graphsFilters {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1.5rem;
+    }
+    
+    .graphsFilters label {
+        min-width: auto;
+        margin-bottom: 0.5rem;
+    }
+    
+    .filterSelect {
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .chartWrapper {
+        flex: 1 1 100%;
+        padding: 1.5rem;
+    }
+    
+    .chartWrapper h3 {
+        font-size: 1.25rem;
+    }
+    
+    .exportSection {
+        padding: 1.5rem;
+    }
+    
+    .exportButton {
+        width: 100%;
+        min-width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .graphsMain h2 {
+        font-size: 1.5rem;
+    }
+    
+    .graphsFilters {
+        padding: 1rem;
+    }
+    
+    .chartWrapper {
+        padding: 1rem;
+    }
+    
+    .exportSection {
+        padding: 1rem;
+    }
+}
