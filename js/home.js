@@ -90,8 +90,6 @@ function saveFormData() {
     expenses.push(expense);
     const json = JSON.stringify(expenses);
     localStorage.setItem("expenses", json);
-    
-    console.log(json);
 
     // If everything went well return 'true'
     return true;
